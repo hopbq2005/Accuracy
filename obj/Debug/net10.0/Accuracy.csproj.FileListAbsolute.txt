@@ -1,0 +1,14 @@
+C:\Users\hopbq\Documents\Accuracy\obj\Debug\net10.0\Accuracy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hopbq\Documents\Accuracy\obj\Debug\net10.0\Accuracy.AssemblyInfoInputs.cache
+C:\Users\hopbq\Documents\Accuracy\obj\Debug\net10.0\Accuracy.AssemblyInfo.cs
+C:\Users\hopbq\Documents\Accuracy\obj\Debug\net10.0\Accuracy.csproj.CoreCompileInputs.cache
+C:\Users\hopbq\Documents\Accuracy\bin\Debug\net10.0\Accuracy.exe
+C:\Users\hopbq\Documents\Accuracy\bin\Debug\net10.0\Accuracy.deps.json
+C:\Users\hopbq\Documents\Accuracy\bin\Debug\net10.0\Accuracy.runtimeconfig.json
+C:\Users\hopbq\Documents\Accuracy\bin\Debug\net10.0\Accuracy.dll
+C:\Users\hopbq\Documents\Accuracy\bin\Debug\net10.0\Accuracy.pdb
+C:\Users\hopbq\Documents\Accuracy\obj\Debug\net10.0\Accuracy.dll
+C:\Users\hopbq\Documents\Accuracy\obj\Debug\net10.0\refint\Accuracy.dll
+C:\Users\hopbq\Documents\Accuracy\obj\Debug\net10.0\Accuracy.pdb
+C:\Users\hopbq\Documents\Accuracy\obj\Debug\net10.0\Accuracy.genruntimeconfig.cache
+C:\Users\hopbq\Documents\Accuracy\obj\Debug\net10.0\ref\Accuracy.dll
